@@ -29,6 +29,7 @@ const FILES = [
   "./js/ui/result.js",
   "./js/ui/settings.js",
   "./js/ui/setup.js",
+  "./data/features.json",
   "./data/japan-map.svg",
   "./data/prefectures.json",
   "./icons/apple-touch-icon.png",

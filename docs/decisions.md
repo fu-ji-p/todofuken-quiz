@@ -13,3 +13,4 @@
 - 2026-12-23 画面のバージョン表示は `version.json?running`(キャッシュ優先)を読む。`version.json` はネットワーク優先なので、更新前に新しい番号が出てしまうため。
 - 2026-12-23 クイズの選択項目に `showIf`(表示条件)と `inRecord: false`(最高記録のキーに含めない)を足した。
 - 2026-12-23 `js/lib/` に `geometry.js`(図形の計算)と `regions.js`(地方区分)、`js/update.js`(更新通知)を足した。計算をブラウザなしでテストするため。
+- 2026-12-23 `features.json` の「要確認」の印はアプリのデータに混ぜず、`docs/features-checks.json` に分けた。一覧表は `scripts/build-review.mjs` で作る。
