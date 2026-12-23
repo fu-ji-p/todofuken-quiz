@@ -26,12 +26,13 @@ function safeStorage() {
 
 async function main() {
   // ?running は「いま動いている版」の番号。ただの version.json は最新版の確認に使う(sw.js 参照)
-  const [prefs, mapSvg, { version }] = await Promise.all([
+  const [prefs, features, mapSvg, { version }] = await Promise.all([
     load("./data/prefectures.json", "json"),
+    load("./data/features.json", "json"),
     load("./data/japan-map.svg", "text"),
     load("./version.json?running", "json"),
   ]);
-  const data = { prefs, mapSvg, prefByCode: new Map(prefs.map((p) => [p.code, p])) };
+  const data = { prefs, features, mapSvg, prefByCode: new Map(prefs.map((p) => [p.code, p])) };
   const store = createStore(safeStorage());
   applyRuby(store.settings.ruby);
   setSoundEnabled(store.settings.sound);

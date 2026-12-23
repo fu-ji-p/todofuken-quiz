@@ -10,6 +10,12 @@ export const REGIONS = [
   { id: "kyushu-okinawa", label: "九州・沖縄", kana: "きゅうしゅう・おきなわ", nextTo: ["chugoku", "shikoku"] },
 ];
 
+/** クイズ設定画面の「はんい」の選択肢 */
+export const SCOPE_CHOICES = [
+  { value: "all", label: "全国", ruby: [["全国", "ぜんこく"]] },
+  ...REGIONS.map((r) => ({ value: r.id, label: r.label, ruby: [[r.label, r.kana]] })),
+];
+
 export function codesInRegion(prefs, regionId) {
   return prefs.filter((p) => p.region === regionId).map((p) => p.code);
 }

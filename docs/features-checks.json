@@ -1,0 +1,1232 @@
+{
+  "01-potato": {
+    "status": "ok",
+    "note": "令和6年産・4年産の県別収穫量。北海道が約8割で1位。上位10県の漏れを追加",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040389439&fileKind=0"
+  },
+  "01-dairy": {
+    "status": "ok",
+    "note": "令和6年畜産統計の乳用牛頭数。北海道が約6割で1位。上位10県の漏れを追加",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040226097&fileKind=0"
+  },
+  "01-snow-festival": {
+    "status": "ok",
+    "note": "大雪像を確認。弘前城雪燈籠まつり・只見の雪まつりにも大雪像あり",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00964.html"
+  },
+  "01-drift-ice": {
+    "status": "ok",
+    "note": "オホーツク海沿岸への接岸を確認",
+    "url": "https://weathernews.jp/news/202401/290125/"
+  },
+  "01-ainu": {
+    "status": "ok",
+    "note": "北海道の先住民族と確認。東北北部にもアイヌ語地名があり安全側で追加",
+    "url": "https://www.pref.hokkaido.lg.jp/ks/ass/256476.html"
+  },
+  "01-crane": {
+    "status": "ok",
+    "note": "湿原で営巣、国内の留鳥は北海道と確認",
+    "url": "https://www.env.go.jp/nature/kisho/hogozoushoku/tancho.html"
+  },
+  "02-apple": {
+    "status": "ok",
+    "note": "令和6年産の果樹統計で青森は収穫量の約6割。2%以上の県はすべて入っている",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004046679"
+  },
+  "02-nebuta": {
+    "status": "ok",
+    "note": "灯籠の祭りと確認。10は尾島ねぷたを確認、08・13は弱い資料のみで安全側",
+    "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/minzoku_mukei_02.html"
+  },
+  "02-garlic": {
+    "status": "ok",
+    "note": "令和6年産・4年産の県別収穫量。青森が約66%で1位。上位10県の漏れを追加(4位以下は2%以下)",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040389480&fileKind=0"
+  },
+  "02-sannai": {
+    "status": "ok",
+    "note": "青森市の縄文時代の特別史跡と確認",
+    "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kinen_tokusi_01.html"
+  },
+  "02-shirakami": {
+    "status": "ok",
+    "note": "青森・秋田にまたがるブナ林と確認",
+    "url": "https://www.env.go.jp/nature/isan/worldheritage/japanese/shirakami/data.html"
+  },
+  "03-wanko": {
+    "status": "ok",
+    "note": "岩手の100年フードと確認",
+    "url": "https://www.bunka.go.jp/seisaku/shokubunka/foodculture/hyakunenfood/jirei/list_iwate.html"
+  },
+  "03-chusonji": {
+    "status": "ok",
+    "note": "金色堂は「こんじきどう」と確認。文中の「金色の」は「きんいろ」とも読め、選択の余地あり",
+    "url": "https://online.bunka.go.jp/db/heritages/detail/199039"
+  },
+  "03-ironware": {
+    "status": "ok",
+    "note": "盛岡市・奥州市の南部鉄器と鉄瓶を確認(検索結果の要約)",
+    "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202402/202402_02_jp.html"
+  },
+  "03-sanriku": {
+    "status": "ok",
+    "note": "青森〜宮城の海岸と確認。リアスは宮古以南、北は断崖",
+    "url": "https://www.env.go.jp/nature/nationalparks/list/sanriku-fukko/feature/story/"
+  },
+  "03-wakame": {
+    "status": "ok",
+    "note": "令和5年の県別収獲量で岩手は約27%。上位10県の北海道・神奈川・愛知・大阪(各0.6〜1.6%)を追加",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004043326"
+  },
+  "04-gyutan": {
+    "status": "ok",
+    "note": "仙台を代表するグルメと確認",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu900010/"
+  },
+  "04-tanabata": {
+    "status": "ok",
+    "note": "仙台七夕まつりを確認",
+    "url": "https://tabi-mag.jp/3big-tanabata/"
+  },
+  "04-matsushima": {
+    "status": "ok",
+    "note": "宮城県松島町、260余りの島と確認",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu900004/"
+  },
+  "04-oyster": {
+    "status": "ok",
+    "note": "令和5年の県別収獲量で宮城は約14%。上位10県はすべて入っている",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004043326"
+  },
+  "04-kokeshi": {
+    "status": "ok",
+    "note": "宮城伝統こけしの産地に鳴子が含まれる",
+    "url": "https://www.pref.miyagi.jp/soshiki/shinsan/01kokesi.html"
+  },
+  "05-namahage": {
+    "status": "ok",
+    "note": "男鹿で大みそかの晩に家々を回ると確認",
+    "url": "https://www.namahage-oga.akita.jp/panf/japan/back.pdf"
+  },
+  "05-kiritanpo": {
+    "status": "ok",
+    "note": "秋田の代表的な郷土料理と確認",
+    "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine1_5.html"
+  },
+  "05-kanto": {
+    "status": "ok",
+    "note": "提灯をつるす秋田の祭りと確認(検索結果の要約)",
+    "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202207/202207_05_jp.html"
+  },
+  "05-tazawako": {
+    "status": "ok",
+    "note": "仙北市、水深423.4mと確認",
+    "url": "https://www.city.semboku.akita.jp/sightseeing/travel/nature/index.html"
+  },
+  "05-magewappa": {
+    "status": "ok",
+    "note": "大館曲げわっぱを確認(検索結果)。10は入山メンパを確認、09は未確認で安全側",
+    "url": "https://www.jreast.co.jp/akita/meettheheart/column/article59.html"
+  },
+  "06-cherry": {
+    "status": "ok",
+    "note": "令和6年産で山形は約75%。県別値があるのは北海道・秋田・山形・山梨だけで、青森・福島・長野などの量は未確認",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004046686"
+  },
+  "06-hanagasa": {
+    "status": "ok",
+    "note": "花笠を使う踊りの祭りと確認。31は傘踊りとの混同を避ける安全側(未確認)",
+    "url": "https://hanagasa.jp/download/data/2022_hanagasa_pnf.pdf"
+  },
+  "06-shogi": {
+    "status": "ok",
+    "note": "国内の駒の約9割が天童周辺と確認",
+    "url": "https://tabi-mag.jp/yg0016/"
+  },
+  "06-juhyo": {
+    "status": "ok",
+    "note": "蔵王の樹氷を確認。宮城側でも見られる",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00225.html"
+  },
+  "06-imoni": {
+    "status": "ok",
+    "note": "東北の秋の河原行事と確認。津和野の芋煮、大洲のいもたきを追加(検索結果で確認)",
+    "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201511/201511_13_jp.html"
+  },
+  "07-peach": {
+    "status": "ok",
+    "note": "令和6年産で福島は約27%。上位10県の青森(1.8%)・岐阜・香川(各約0.5%)を追加",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004046684"
+  },
+  "07-akabeko": {
+    "status": "ok",
+    "note": "会津の郷土玩具と確認",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00505.html"
+  },
+  "07-tsurugajo": {
+    "status": "ok",
+    "note": "会津若松市、赤瓦の天守と確認",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu900324/"
+  },
+  "07-inawashiro": {
+    "status": "ok",
+    "note": "福島県中央、国内4番目の広さと確認",
+    "url": "https://www.pref.fukushima.lg.jp/sec/298/inawashiro-chousa.html"
+  },
+  "07-kitakata": {
+    "status": "ok",
+    "note": "喜多方市のご当地ラーメンと確認",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu900205/"
+  },
+  "07-nomaoi": {
+    "status": "ok",
+    "note": "相馬野馬追の甲冑競馬を確認。06は米沢の騎馬武者を確認、19は未確認で安全側",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu008005/"
+  },
+  "08-natto": {
+    "status": "ok",
+    "note": "水戸の納豆を確認。山形の雪割納豆、京都も納豆メーカーが多く追加",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/natto_ibaraki.html"
+  },
+  "08-melon": {
+    "status": "ok",
+    "note": "茨城は令和6年産で約27%。全県調査の令和4年産で2%以上の秋田・新潟を追加",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002116365"
+  },
+  "08-kasumigaura": {
+    "status": "ok",
+    "note": "茨城県南東の湖と確認。千葉は流域に入るため12は残してよい",
+    "url": "https://www.ktr.mlit.go.jp/dousui/dousui0019.html"
+  },
+  "08-kairakuen": {
+    "status": "ok",
+    "note": "水戸市、約100種3000本の梅を確認",
+    "url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/download/kairakuen.html"
+  },
+  "08-tsukuba": {
+    "status": "ok",
+    "note": "国などの29機関と民間研究所の集積を確認",
+    "url": "https://www.pref.ibaraki.jp/kikaku/chiiki/kennan/documents/tsukubasciencecity.html"
+  },
+  "08-lotus": {
+    "status": "ok",
+    "note": "令和6年産と全県が載る4年産。茨城が約5割で1位。4年産は千葉2.3%・岡山1.9%・広島1.8%",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040128838&fileKind=0"
+  },
+  "09-strawberry": {
+    "status": "ok",
+    "note": "令和6年産で栃木は約16%。2%以上の岐阜・香川を追加。大分など調査対象外の県は量を未確認",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004045985"
+  },
+  "09-toshogu": {
+    "status": "ok",
+    "note": "日光市、神厩舎の猿の彫刻を確認",
+    "url": "https://tabi-mag.jp/tg0207/"
+  },
+  "09-gyoza": {
+    "status": "ok",
+    "note": "宇都宮を確認(検索結果)。24は津ぎょうざを確認、13・28は未確認で安全側",
+    "url": "https://gendai.media/articles/-/118115"
+  },
+  "09-kegon": {
+    "status": "ok",
+    "note": "日光市の滝と確認",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu900200/"
+  },
+  "09-mashiko": {
+    "status": "ok",
+    "note": "益子町の県指定伝統工芸品と確認",
+    "url": "https://www.pref.tochigi.lg.jp/f02/dentoukougei-shopguide.html"
+  },
+  "09-kanpyo": {
+    "status": "ok",
+    "note": "栃木県が国内のほとんどを生産",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/tochigi.html"
+  },
+  "10-kusatsu": {
+    "status": "ok",
+    "note": "群馬県、自然湧出量の多い温泉と確認",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu005002/"
+  },
+  "10-cabbage": {
+    "status": "ok",
+    "note": "群馬県ページで嬬恋の高原キャベツを確認。追加は夏秋キャベツ統計(令和6・4年産)と熊本県・山梨県資料からの推定を含む。「高原で育てる」県の範囲は統計では確定できない",
+    "url": "https://www.pref.gunma.jp/07/p14200016.html"
+  },
+  "10-konnyaku": {
+    "status": "ok",
+    "note": "令和6年産は群馬が約97%。2位以下は各1.2%以下だが上位10県の漏れを追加。39・43は4年産の栽培面積順位から",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286497&fileKind=0"
+  },
+  "10-daruma": {
+    "status": "ok",
+    "note": "高崎市がだるまの産地",
+    "url": "https://www.pref.gunma.jp/site/houdou/640829.html"
+  },
+  "10-tomioka": {
+    "status": "ok",
+    "note": "富岡市、2014年登録と確認",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00047.html"
+  },
+  "11-negi": {
+    "status": "ok",
+    "note": "深谷市周辺の「深谷ねぎ」が全国的に有名",
+    "url": "https://www.pref.saitama.lg.jp/saitama-wassyoi/know/recommend/item/yasai01.html"
+  },
+  "11-kawagoe": {
+    "status": "ok",
+    "note": "蔵造りの町並みが残ると確認",
+    "url": "https://www.seiburailway.jp/sightseeing/kawagoe/index.html"
+  },
+  "11-chichibu": {
+    "status": "ok",
+    "note": "秩父市の秩父夜祭を確認。読みを明記した資料は未発見",
+    "url": "https://www.pref.saitama.lg.jp/b0112/kanko-tiiki-info/enjoy-winter.html"
+  },
+  "11-hina-doll": {
+    "status": "ok",
+    "note": "節句・ひな人形の出荷額が全国一と確認。20・36は未確認で安全側",
+    "url": "https://www.pref.saitama.lg.jp/a0206/kodomo/data14_03_kougyouseihin.html"
+  },
+  "11-sakitama": {
+    "status": "ok",
+    "note": "行田市の大型古墳群と確認",
+    "url": "https://www.pref.saitama.lg.jp/a1105/910-20091204-117.html"
+  },
+  "12-peanut": {
+    "status": "ok",
+    "note": "千葉県資料の令和6年産。千葉が86.5%で1位。4位鹿児島1.2%。山梨・岐阜・長崎はごく少量だが7位以内。8位以下は確認できず",
+    "url": "https://www.pref.chiba.lg.jp/seisan/jouhou/documents/r7data48-74.pdf"
+  },
+  "12-narita": {
+    "status": "ok",
+    "note": "千葉県成田市と確認(検索結果の抜粋)",
+    "url": "https://www.mlit.go.jp/sogoseisaku/region/kankosyakaisihon/83/1205.pdf"
+  },
+  "12-soy-sauce": {
+    "status": "ok",
+    "note": "江戸時代からの野田のしょうゆづくりを市の資料で確認",
+    "url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/000/779/4-4a.pdf"
+  },
+  "12-kujukuri": {
+    "status": "ok",
+    "note": "全長66kmの砂浜と確認",
+    "url": "https://tabi-mag.jp/ch0110/"
+  },
+  "13-diet": {
+    "status": "ok",
+    "note": "参議院公式の案内で確認。所在は千代田区永田町",
+    "url": "https://www.gltjp.com/ja/directory/item/12401/"
+  },
+  "13-kaminarimon": {
+    "status": "ok",
+    "note": "東京都の観光公式で台東区浅草の雷門を確認",
+    "url": "https://www.gotokyo.org/jp/spot/15/index.html"
+  },
+  "13-komatsuna": {
+    "status": "ok",
+    "note": "令和6年産・4年産の県別収穫量。東京は約6%で4位。京都2.4%と2%前後の県を追加",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040389451&fileKind=0"
+  },
+  "13-kiriko": {
+    "status": "ok",
+    "note": "都の資料と産地記事で確認。産地は江東区中心の関東一円だが国の指定は東京の品目",
+    "url": "https://www.nippon.com/ja/articles/-/55366"
+  },
+  "13-ogasawara": {
+    "status": "ok",
+    "note": "林野庁の世界遺産概要で東京都小笠原村と確認",
+    "url": "https://www.rinya.maff.go.jp/j/sin_riyou/sekaiisan/ogasawara_gaiyou.html"
+  },
+  "13-sumo": {
+    "status": "ok",
+    "note": "墨田区資料で両国国技館の所在と大相撲を確認",
+    "url": "https://www.sumo.or.jp/pdf/sumo_museum/250914_leaflet.pdf"
+  },
+  "14-chinatown": {
+    "status": "ok",
+    "note": "三大中華街は横浜・神戸・長崎。池袋にも中国料理店の集積があり13は安全側で追加",
+    "url": "https://kids.rurubu.jp/article/215689/"
+  },
+  "14-daibutsu": {
+    "status": "ok",
+    "note": "鎌倉市長谷の高徳院の本尊で国宝と確認",
+    "url": "https://www.kanaloco.jp/news/culture/bunka/article-1276970.html"
+  },
+  "14-hakone": {
+    "status": "ok",
+    "note": "国交省の観光データベースで箱根の温泉と確認",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01103.html"
+  },
+  "14-yosegi": {
+    "status": "ok",
+    "note": "箱根の寄木細工で、木の自然の色で模様を作ると確認",
+    "url": "https://www.kanaloco.jp/news/life/article-791011.html"
+  },
+  "14-misaki": {
+    "status": "ok",
+    "note": "県観光協会の特集で三崎のまぐろを確認。三崎は神奈川県三浦市の港",
+    "url": "https://kanagawa-kankou.or.jp/features/307"
+  },
+  "15-rice": {
+    "status": "ok",
+    "note": "令和7年産水稲の県別収穫量。新潟が1位。2%以上の県は全て登録済み。三重1.8%・愛知1.7%を追加",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040420282&fileKind=0"
+  },
+  "15-sado": {
+    "status": "ok",
+    "note": "島の読みが資料で割れるため「さど」だけの文にした",
+    "url": "https://www.city.sado.niigata.jp/uploaded/attachment/17335.pdf"
+  },
+  "15-tsubame": {
+    "status": "ok",
+    "note": "内閣官房資料で燕市の金属洋食器(スプーン等)の国内生産9割以上を確認",
+    "url": "https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/c-keikaku/niigataken-tsubameshi_kinzokuyoshokki_2-1.pdf"
+  },
+  "15-shinano": {
+    "status": "ok",
+    "note": "国交省資料で新潟市で日本海に注ぐと確認。長野県内では千曲川と呼ぶ",
+    "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0405_shinano/0405_shinano_00.html"
+  },
+  "15-fireworks": {
+    "status": "ok",
+    "note": "国交省の観光データベースで長岡の花火を確認",
+    "url": "https://www.mlit.go.jp/tagengo-db/en/R2-01246.html"
+  },
+  "16-tateyama": {
+    "status": "ok",
+    "note": "公式サイトで春の雪の大谷を確認",
+    "url": "https://www.alpen-route.com/enjoy_navi/snow_otani/2025/"
+  },
+  "16-firefly-squid": {
+    "status": "ok",
+    "note": "富山は知名度が高く、漁獲量は兵庫が上回ると新聞記事で確認。県別の公的な表は見つからず、範囲は確かめきれない",
+    "url": "https://www.kobe-np.co.jp/rentoku/terroir/202203/0015168590.shtml"
+  },
+  "16-medicine": {
+    "status": "ok",
+    "note": "富山県資料で300年以上の歴史を確認。33は備中売薬、09・11・22・35は現在の医薬品生産額が上位",
+    "url": "https://www.pref.toyama.jp/documents/18465/kusurinotoyamaken_jpn2605.pdf"
+  },
+  "16-kurobe": {
+    "status": "ok",
+    "note": "富山県立山町にあると確認。観光の入口は長野側にもあるがダムは富山県",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu011018/"
+  },
+  "16-tulip": {
+    "status": "ok",
+    "note": "主産地は富山と新潟",
+    "url": "https://www.pref.niigata.lg.jp/sec/nosanengei/hanaki.html"
+  },
+  "16-gokayama": {
+    "status": "ok",
+    "note": "文化庁サイトで富山県南砺市の世界遺産と確認",
+    "url": "https://online.bunka.go.jp/special_content/hlink4"
+  },
+  "17-kenrokuen": {
+    "status": "ok",
+    "note": "石川県の公式ページで特別名勝の庭園と確認",
+    "url": "https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/"
+  },
+  "17-gold-leaf": {
+    "status": "ok",
+    "note": "金沢市資料で全国の金箔の99%以上と確認",
+    "url": "https://www4.city.kanazawa.lg.jp/material/files/group/30/100324dentou-jpn.pdf"
+  },
+  "17-wajima": {
+    "status": "ok",
+    "note": "石川県資料で国指定の伝統的工芸品と確認",
+    "url": "https://toukei.pref.ishikawa.lg.jp/dl/5303/R7j_32.pdf"
+  },
+  "17-noto": {
+    "status": "ok",
+    "note": "日本海側の半島で石川県と富山県(氷見市)にまたがると確認",
+    "url": "https://event.rakuten.co.jp/area/japan/hanto/noto/"
+  },
+  "17-yuzen": {
+    "status": "ok",
+    "note": "石川県資料で国指定の伝統的工芸品と確認",
+    "url": "https://toukei.pref.ishikawa.lg.jp/dl/5303/R7j_32.pdf"
+  },
+  "18-glasses": {
+    "status": "ok",
+    "note": "福井財務事務所の資料で眼鏡枠の出荷額が全国の9割超と確認",
+    "url": "https://lfb.mof.go.jp/hokuriku/content/025/2025013002.pdf"
+  },
+  "18-dinosaur": {
+    "status": "ok",
+    "note": "群馬県立自然史博物館の目録2022年版は19道県。群馬と香川が漏れ。既存の16道県は全て目録にある。福井は国内の恐竜化石の多くを産出",
+    "url": "https://www.gmnh.pref.gunma.jp/wp-content/uploads/bulletin27_16.pdf"
+  },
+  "18-tojinbo": {
+    "status": "ok",
+    "note": "坂井市の海岸のがけで読みも「とうじんぼう」と確認",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu900293/"
+  },
+  "18-crab": {
+    "status": "ok",
+    "note": "令和5年の漁獲量で福井は約19%。鳥取・兵庫・石川・新潟・島根など主な県は入っている",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004043248"
+  },
+  "18-eiheiji": {
+    "status": "ok",
+    "note": "国交省の観光データベースで禅の修行の寺と確認",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01259.html"
+  },
+  "19-grape": {
+    "status": "ok",
+    "note": "令和6年産で山梨は約26%。上位10県の愛知(1.9%)を追加",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004046688"
+  },
+  "19-fujigoko": {
+    "status": "ok",
+    "note": "山梨県公式と文化庁サイトで確認。五湖とも山梨県",
+    "url": "https://www.pref.yamanashi.jp/water/megumi/utsukushisa/mizuumi.html"
+  },
+  "19-houtou": {
+    "status": "ok",
+    "note": "農水省で平打ち麺の郷土料理と確認。埼玉に似た「煮ぼうとう」。10は似た料理があり資料未確認で安全側",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/hoto.html"
+  },
+  "19-jewel": {
+    "status": "ok",
+    "note": "甲府市が宝石研磨の集積地",
+    "url": "https://www.pref.yamanashi.jp/shouko/kogyo/jewelry/"
+  },
+  "19-shingen": {
+    "status": "ok",
+    "note": "農水省・山梨の観光公式で確認。10は箕輪城、22は三方ヶ原を資料で確認。14・21・23は合戦地などで資料未確認、安全側",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/yamanasi.html"
+  },
+  "20-lettuce": {
+    "status": "ok",
+    "note": "alic資料で野辺山高原のレタスを確認。追加は夏秋レタス統計(令和6・4年産)の少量産地で、高原かどうかは県ごとに未確認の推定",
+    "url": "https://www.alic.go.jp/content/000084472.pdf"
+  },
+  "20-zenkoji": {
+    "status": "ok",
+    "note": "長野市資料で確認。同名の善光寺が岐阜市・関市、愛知県稲沢市にもある",
+    "url": "https://www.city.nagano.nagano.jp/documents/14054/05_zenkouji.pdf"
+  },
+  "20-soba": {
+    "status": "ok",
+    "note": "農水省と国交省の資料で確認。信州は長野の旧国名",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00714.html"
+  },
+  "20-precision": {
+    "status": "ok",
+    "note": "諏訪市の特区計画書で時計など精密機械工業の発展を確認。山形にも時計工場",
+    "url": "https://www.chisou.go.jp/tiiki/kouzou2/nintei/nintei15/11toke.pdf"
+  },
+  "20-matsumotojo": {
+    "status": "ok",
+    "note": "黒漆塗りの下見板の国宝天守と確認",
+    "url": "https://www.nippon.com/ja/guide-to-japan/castle00116029/"
+  },
+  "20-alps": {
+    "status": "ok",
+    "note": "3000m峰の一覧で長野にかかる山が多いと確認",
+    "url": "https://tabi-mag.jp/3000mpeak/"
+  },
+  "21-shirakawago": {
+    "status": "ok",
+    "note": "文化庁サイトで岐阜県白川村の世界遺産と確認",
+    "url": "https://online.bunka.go.jp/special_content/hlink4"
+  },
+  "21-ukai": {
+    "status": "ok",
+    "note": "岐阜市公式の資料で確認。読みは「ながらがわ」「うかい」",
+    "url": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1019997/1020022.html"
+  },
+  "21-knife": {
+    "status": "ok",
+    "note": "関市は刃物の産地",
+    "url": "https://www.kankou-gifu.jp/spot/detail_3565.html"
+  },
+  "21-washi": {
+    "status": "ok",
+    "note": "岐阜県の観光公式で確認",
+    "url": "https://www.kankou-gifu.jp/article/detail_6.html"
+  },
+  "21-takayama": {
+    "status": "ok",
+    "note": "岐阜県の観光公式で確認。読みも一致",
+    "url": "https://www.kankou-gifu.jp/kyouiku/spot/detail_1209.html"
+  },
+  "22-tea": {
+    "status": "ok",
+    "note": "全県が載る令和2年産の荒茶生産量。静岡1位(令和7年産は2位)。上位10県は登録済み。0.2〜0.8%の県を念のため追加",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101839&fileKind=0"
+  },
+  "22-eel": {
+    "status": "ok",
+    "note": "令和5年の収獲量で静岡は約12%。上位10県の熊本(0.9%)を追加。福岡・愛媛は0.3%以下で見送り",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004043334"
+  },
+  "22-piano": {
+    "status": "ok",
+    "note": "静岡県公式でピアノ出荷の全国シェア100%と確認。20はギター、23はバイオリン。11は資料未確認で安全側",
+    "url": "https://www.pref.shizuoka.jp/kensei/information/myshizuoka/1002260/1040946/1011310.html"
+  },
+  "22-fujisan": {
+    "status": "ok",
+    "note": "環境省の世界遺産ページで山梨県と静岡県にあると確認",
+    "url": "https://www.env.go.jp/nature/isan/fujisan/recommendation.html"
+  },
+  "22-wasabi": {
+    "status": "ok",
+    "note": "茨城県掲載の林野庁資料(令和5年・根茎)。静岡が1位で約65%。上位10県の漏れを追加(5位以下は2%未満)",
+    "url": "https://www.pref.ibaraki.jp/nourinsuisan/ringyose/kinoko/documents/r6toukeijouhouno33.pdf"
+  },
+  "22-plastic-model": {
+    "status": "ok",
+    "note": "静岡県公式で出荷額日本一と確認。2位は年により東京都か栃木県",
+    "url": "https://www.pref.shizuoka.jp/kensei/information/myshizuoka/1002260/1040946/1011308.html"
+  },
+  "23-car": {
+    "status": "ok",
+    "note": "愛知県資料で輸送用機械が最多と確認。山口は防府に乗用車工場、熊本は自動車関連が基幹産業",
+    "url": "https://www.pref.aichi.jp/uploaded/attachment/569942.pdf"
+  },
+  "23-shachihoko": {
+    "status": "ok",
+    "note": "名古屋城公式で金鯱を確認。大阪城・岡山城にも金のしゃちほこがある",
+    "url": "https://www.nagoyajo.city.nagoya.jp/learn/"
+  },
+  "23-chrysanthemum": {
+    "status": "ok",
+    "note": "愛知と沖縄は確認。福岡・鹿児島は念のため含めた",
+    "url": "https://gentosha-go.com/articles/-/10196"
+  },
+  "23-seto": {
+    "status": "ok",
+    "note": "瀬戸市の条例で「せともの」の語源と確認",
+    "url": "https://www.city.seto.aichi.jp/docs/2022/03/31/00128/files/jorei.pdf"
+  },
+  "23-miso-udon": {
+    "status": "ok",
+    "note": "農水省の愛知県ページで郷土料理と確認",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/aichi.html"
+  },
+  "24-ise": {
+    "status": "ok",
+    "note": "内宮・外宮などの総称で伊勢市にある。三重だけ",
+    "url": "https://www.kankomie.or.jp/special/iseshima/about/index"
+  },
+  "24-pearl": {
+    "status": "ok",
+    "note": "長崎・愛媛・三重が三大産地",
+    "url": "https://www.jfa.maff.go.jp/j/saibai/attach/pdf/shinju-65.pdf"
+  },
+  "24-ninja": {
+    "status": "ok",
+    "note": "伊賀市は三重県。甲賀(滋賀)は別の忍者の里で、文は「伊賀」なので三重だけ",
+    "url": "https://www.city.iga.lg.jp/cmsfiles/contents/0000002/2982/05-18.pdf"
+  },
+  "24-lobster": {
+    "status": "ok",
+    "note": "三重の県の魚で、令和5年の漁獲量は千葉に次ぐ約14%。上位県はすべて入っている",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004043248"
+  },
+  "24-kumanokodo": {
+    "status": "ok",
+    "note": "伊勢路は三重。紀伊路は京都の鳥羽離宮が起点と和歌山県資料にあり、念のため京都を追加。奈良は小辺路で確認",
+    "url": "https://www.kankomie.or.jp/special/kumanokodo/"
+  },
+  "25-biwako": {
+    "status": "ok",
+    "note": "琵琶湖は滋賀県。県の郷土料理ページの琵琶湖産の記述で確認。面積の資料は未参照",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/funa_zushi_shiga.html"
+  },
+  "25-funazushi": {
+    "status": "ok",
+    "note": "農水省の郷土料理で伝承地域は滋賀県内全域。塩と飯で漬ける",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/funa_zushi_shiga.html"
+  },
+  "25-shigaraki": {
+    "status": "ok",
+    "note": "信楽は甲賀市。たぬきの置物が名産と国交省の解説で確認",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00387.html"
+  },
+  "25-hikonejo": {
+    "status": "ok",
+    "note": "天守などが1952年に国宝指定。彦根市",
+    "url": "https://online.bunka.go.jp/index.php/heritages/detail/174632"
+  },
+  "25-enryakuji": {
+    "status": "ok",
+    "note": "比叡山は滋賀と京都にまたがる。京都を入れてあるのは正しい",
+    "url": "https://www.keihan.co.jp/visiting/spot/detail/135.html"
+  },
+  "26-kinkakuji": {
+    "status": "ok",
+    "note": "正式名は鹿苑寺。二層・三層に金ぱく。京都市",
+    "url": "https://ja.kyoto.travel/komafuda/show.php?id=2251&lang=ja"
+  },
+  "26-gion": {
+    "status": "ok",
+    "note": "京都は確認。大分の日田祇園も山鉾が巡行するので追加。山口は山車の記述のみだが残す",
+    "url": "https://online.bunka.go.jp/heritages/detail/188862"
+  },
+  "26-amanohashidate": {
+    "status": "ok",
+    "note": "砂州を5000本以上の松がおおう。宮津市",
+    "url": "https://www.pref.kyoto.jp/hashidate-model/documents/s2-1-3.pdf"
+  },
+  "26-nishijin": {
+    "status": "ok",
+    "note": "京都府の伝統的工芸品のページで確認",
+    "url": "https://www.pref.kyoto.jp/senshoku/nisijin.html"
+  },
+  "26-matcha": {
+    "status": "ok",
+    "note": "宇治茶は茶葉に奈良・滋賀・三重産も使うが、宇治の地名は京都",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/uzitya.html"
+  },
+  "27-takoyaki": {
+    "status": "ok",
+    "note": "大阪を代表する食べ物と観光局が紹介。兵庫は明石焼きがあり妥当",
+    "url": "https://osaka-info.jp/gourmet/gastronomy-takoyaki/"
+  },
+  "27-daisen-kofun": {
+    "status": "ok",
+    "note": "堺市の日本最大の古墳。市も別名に大仙古墳をあげる。読みは辞書(大山古墳の項)で確認",
+    "url": "https://www.city.sakai.lg.jp/kanko/hakubutsukan/collection/mozukofungun/kofun.html"
+  },
+  "27-sakai-knife": {
+    "status": "ok",
+    "note": "堺打刃物は国の伝統的工芸品",
+    "url": "https://www.pref.osaka.lg.jp/o110070/mono/dento/dento16.html"
+  },
+  "27-bunraku": {
+    "status": "ok",
+    "note": "大阪発祥を確認。清和文楽(熊本)、真桑(岐阜)、知立(愛知)、阿波(徳島)、淡路(兵庫)も近い。香川の直島は資料未確認",
+    "url": "https://www.kkr.mlit.go.jp/kokudokeikaku/program/data/2011/bland/pdf/01_04.pdf"
+  },
+  "27-hideyoshi": {
+    "status": "ok",
+    "note": "1583年に大阪城の築城開始。墨俣一夜城(岐阜、伝承)と和歌山城(秀吉が命じた)を追加",
+    "url": "https://www.keihan.co.jp/k-press/feature/202605-toku.php"
+  },
+  "27-danjiri": {
+    "status": "ok",
+    "note": "岸和田市の祭り。地名があり大阪だけ",
+    "url": "https://osaka-info.jp/experience/ja/osaka/spot/472"
+  },
+  "28-himejijo": {
+    "status": "ok",
+    "note": "白しっくいの城で世界遺産。姫路市",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu900254/"
+  },
+  "28-onion": {
+    "status": "ok",
+    "note": "令和6年産の県別収穫量。兵庫は約7%で3位。上位10県の漏れを追加",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040389479&fileKind=0"
+  },
+  "28-koshien": {
+    "status": "ok",
+    "note": "球場は西宮市。春と夏の全国大会の会場",
+    "url": "https://spaia.jp/column/baseball/hsb/1521"
+  },
+  "28-meridian": {
+    "status": "ok",
+    "note": "東経135度線は京都・兵庫・和歌山を通る",
+    "url": "https://tabi-mag.jp/wa0233/"
+  },
+  "28-akashi-bridge": {
+    "status": "ok",
+    "note": "神戸市垂水区と淡路市を結び、両岸とも兵庫県",
+    "url": "https://www.mlit.go.jp/sogoseisaku/region/kankosyakaisihon/86/2801.pdf"
+  },
+  "29-deer": {
+    "status": "ok",
+    "note": "東大寺の大仏と奈良公園のしかを確認。両方そろうのは奈良。鎌倉は大仏だけ、宮島はしかだけ",
+    "url": "https://narashikanko.or.jp/feature/narapark"
+  },
+  "29-horyuji": {
+    "status": "ok",
+    "note": "現存する世界最古の木造建造物。斑鳩町",
+    "url": "https://online.bunka.go.jp/special_content/hlink1"
+  },
+  "29-persimmon": {
+    "status": "ok",
+    "note": "令和6年産で奈良は約15%。2%以上の山梨(2.8%)を追加",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004046682"
+  },
+  "29-ink": {
+    "status": "ok",
+    "note": "三重の鈴鹿墨も当てはまる",
+    "url": "https://www.pref.mie.lg.jp/CHISHI/HP/72497045140.htm"
+  },
+  "29-yoshino": {
+    "status": "ok",
+    "note": "約3万本の桜。吉野町",
+    "url": "https://weathernews.jp/sakura/spot/345/"
+  },
+  "29-goldfish": {
+    "status": "ok",
+    "note": "愛知・熊本・東京・埼玉も産地",
+    "url": "https://www.pref.aichi.jp/soshiki/suisanshiken/0000085390.html"
+  },
+  "30-mikan": {
+    "status": "ok",
+    "note": "令和6年産で和歌山は約25%。2%以上の県はすべて入っている",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004046674"
+  },
+  "30-ume": {
+    "status": "ok",
+    "note": "令和6年産で和歌山は約58%。上位10県の宮城・茨城・大分と、僅差で11位の青森を追加",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004046687"
+  },
+  "30-koyasan": {
+    "status": "ok",
+    "note": "標高約800mの山上に117の寺。高野町",
+    "url": "https://www.koyasan.or.jp/kongobuji/"
+  },
+  "30-nachi": {
+    "status": "ok",
+    "note": "落差133m。那智勝浦町",
+    "url": "https://www.wakayama-kanko.or.jp/spots/detail_491.html"
+  },
+  "31-sakyu": {
+    "status": "ok",
+    "note": "鳥取は確認。庄内砂丘(山形、約35km)と新潟砂丘(約70km)が漏れているので追加",
+    "url": "https://www.pref.tottori.lg.jp/304423.htm"
+  },
+  "31-nijisseiki": {
+    "status": "ok",
+    "note": "栽培面積は鳥取が全国一(令和4年産)。面積2位の山口を追加。長野・兵庫は今回の資料では未確認",
+    "url": "https://www.maff.go.jp/chushi/seisan/fruits/attach/pdf/index-27.pdf"
+  },
+  "31-daisen": {
+    "status": "ok",
+    "note": "標高1729mで中国地方の最高峰。神奈川に同じ字の大山(おおやま)があり、ふりがななしで区別できないため追加",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00944.html"
+  },
+  "31-rakkyo": {
+    "status": "ok",
+    "note": "作付面積の上位は鳥取・鹿児島・宮崎・福井・沖縄(2016年)",
+    "url": "https://www.alic.go.jp/content/001163710.pdf"
+  },
+  "31-shanshan": {
+    "status": "ok",
+    "note": "鳥取しゃんしゃん祭。鈴つきの傘でおどる。兵庫北部も調べたが同じ祭りは見つからず",
+    "url": "https://kumanichi.com/articles/2025353"
+  },
+  "32-izumo": {
+    "status": "ok",
+    "note": "公式FAQ:一般には「いづもたいしゃ」、正式には「いづもおおやしろ」。文化庁は「いずもたいしゃ」、県観光サイトは両方を併記。今の読みでよい。茨城に常陸国出雲大社があるため追加",
+    "url": "https://izumooyashiro.or.jp/archives/faq/7897"
+  },
+  "32-iwami": {
+    "status": "ok",
+    "note": "大田市の世界遺産の銀山",
+    "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/ginzan/outline.html"
+  },
+  "32-shijimi": {
+    "status": "ok",
+    "note": "島根県の資料で、しじみが宍道湖を代表する水産物と確認",
+    "url": "https://www.pref.shimane.lg.jp/industry/suisan/shinkou/gyosei_info/shinzikohozensaiseikyougikai/houkokusyo.data/2hajimeni.pdf"
+  },
+  "32-oki": {
+    "status": "ok",
+    "note": "島根半島の北約60kmの日本海にある",
+    "url": "https://www.mlit.go.jp/tagengo-db/common/001555713.pdf"
+  },
+  "32-dojo": {
+    "status": "ok",
+    "note": "安来節の代表的なおどり。安来市",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01642.html"
+  },
+  "33-momotaro": {
+    "status": "ok",
+    "note": "岡山は日本遺産。山梨の大月にも伝説があり追加。奈良は資料で確認できなかったが残す",
+    "url": "https://www.okayama-kanko.jp/feature/momotarou"
+  },
+  "33-muscat": {
+    "status": "ok",
+    "note": "県資料で清水白桃とマスカット・オブ・アレキサンドリアの高い全国シェアを確認(平成24〜27年産)",
+    "url": "https://www.pref.okayama.jp/page/detail-16015.html"
+  },
+  "33-korakuen": {
+    "status": "ok",
+    "note": "岡山市の特別名勝。東京に小石川後楽園があり除外は正しい",
+    "url": "https://www.okayama-kanko.jp/spot/10001"
+  },
+  "33-jeans": {
+    "status": "ok",
+    "note": "児島は国産ジーンズ発祥の地。デニム生地はほぼ岡山と広島産で、広島の除外は正しい",
+    "url": "https://www.okayama-kanko.jp/feature/made_in_okayama/38"
+  },
+  "33-bizen": {
+    "status": "ok",
+    "note": "備前市伊部地区が中心。国の伝統的工芸品",
+    "url": "https://www.okayama-kanko.jp/feature/bizenyaki/"
+  },
+  "33-seto-bridge": {
+    "status": "ok",
+    "note": "倉敷市と坂出市を結ぶ。香川の除外は正しい",
+    "url": "https://www.okayama-kanko.jp/spot/10351"
+  },
+  "34-dome": {
+    "status": "ok",
+    "note": "世界遺産の原爆ドーム。広島市公式で確認",
+    "url": "https://www.city.hiroshima.lg.jp/atomicbomb-peace/1036664/1021115/1015065.html"
+  },
+  "34-itsukushima": {
+    "status": "ok",
+    "note": "宮島の嚴島神社と大鳥居、潮の満ち引きする所に建つと県のページで確認",
+    "url": "https://www.pref.hiroshima.lg.jp/lab/topics/20210210/01/"
+  },
+  "34-oyster": {
+    "status": "ok",
+    "note": "令和5年の県別収獲量で広島は約60%。上位10県はすべて入っている",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004043326"
+  },
+  "34-lemon": {
+    "status": "check",
+    "note": "2021年産の出荷量で広島は38.5%。香川(2.7%)と、平成28年産4位の三重を追加。その他14%の内訳は未確認",
+    "url": "https://www.maff.go.jp/chushi/sesaku/export/attach/pdf/kankitu_yushutu-1.pdf"
+  },
+  "34-brush": {
+    "status": "ok",
+    "note": "熊野町の筆は国の伝統的工芸品。地名があり他県に当てはまらない",
+    "url": "https://www.pref.hiroshima.lg.jp/lab/topics/20211020/01/"
+  },
+  "34-momiji": {
+    "status": "ok",
+    "note": "宮島生まれの広島名物と確認。他県の名物は見つからず",
+    "url": "https://www.city.hiroshima.lg.jp/hiroshima-brand/tokusan/1026502/1026507/1014715.html"
+  },
+  "35-fugu": {
+    "status": "ok",
+    "note": "下関に国内唯一のふぐ専門市場。産地として知られる愛知・三重・福井・兵庫・静岡(遠州灘)を追加",
+    "url": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/92703.pdf"
+  },
+  "35-akiyoshidai": {
+    "status": "ok",
+    "note": "美祢市のカルスト台地で、地下に秋芳洞など鍾乳洞が多数",
+    "url": "https://yamaguchi-tourism.jp/dc/detail_14475.html"
+  },
+  "35-kintaikyo": {
+    "status": "ok",
+    "note": "岩国市の木造五連アーチ橋。県の資料で確認",
+    "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/77594.pdf"
+  },
+  "35-hagi": {
+    "status": "ok",
+    "note": "萩市を中心に受けつがれる陶器と確認",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01082.html"
+  },
+  "35-shokasonjuku": {
+    "status": "ok",
+    "note": "萩市に現存。世田谷の松陰神社にも模造の松下村塾があるため13を追加",
+    "url": "https://yamaguchi-tourism.jp/spot/detail_14023.html"
+  },
+  "36-awaodori": {
+    "status": "ok",
+    "note": "徳島市で8月12〜15日。神奈川県大和市でも7月に大きな大会がある",
+    "url": "https://www.mlit.go.jp/tagengo-db/common/001557901.pdf"
+  },
+  "36-naruto": {
+    "status": "ok",
+    "note": "鳴門海峡の渦潮。兵庫県と共同で世界遺産をめざす。28は妥当",
+    "url": "https://web.pref.hyogo.lg.jp/awk12/press/20250729-2.html"
+  },
+  "36-sudachi": {
+    "status": "ok",
+    "note": "徳島県が国内のほとんどを生産",
+    "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0129/pdf/0129_register.pdf"
+  },
+  "36-kazurabashi": {
+    "status": "ok",
+    "note": "三好市のシラクチカズラの橋。読みは「かずらばし」で正しい",
+    "url": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/"
+  },
+  "36-indigo": {
+    "status": "ok",
+    "note": "農水省の記事で藍の収穫の大半が徳島と確認。県別の統計表は見つからず範囲は確かめきれない。あおもり藍・琉球藍の産地を追加",
+    "url": "https://www.maff.go.jp/j/pr/aff/2108/univ01.html"
+  },
+  "37-udon": {
+    "status": "ok",
+    "note": "農林水産省が香川の県民食として紹介",
+    "url": "https://www.maff.go.jp/j/pr/aff/1611/n_search.html"
+  },
+  "37-olive": {
+    "status": "check",
+    "note": "2022年産で香川は全国の約85%。2位以下の県別の表は見つからず、範囲は確かめきれない",
+    "url": "https://news.nissyoku.co.jp/kojocho/hayashi20250616012039517"
+  },
+  "37-kotohira": {
+    "status": "ok",
+    "note": "琴平町。本宮まで785段の石段と確認(観光案内による)",
+    "url": "https://www.ana.co.jp/ja/cn/japan-travel-planner/kagawa/0000003.html"
+  },
+  "37-tameike": {
+    "status": "ok",
+    "note": "数の上位は兵庫・広島・香川・岡山・山口",
+    "url": "https://www.maff.go.jp/j/nousin/bousai/bousai_saigai/b_tameike/gaiyou.html"
+  },
+  "37-uchiwa": {
+    "status": "ok",
+    "note": "丸亀うちわは国の伝統的工芸品。県の資料で確認",
+    "url": "https://www.pref.kagawa.lg.jp/keiei/jibasangyo/dentou.html"
+  },
+  "38-mikan": {
+    "status": "ok",
+    "note": "令和6年産で愛媛は約14%。2%以上の県はすべて入っている",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004046674"
+  },
+  "38-dogo": {
+    "status": "ok",
+    "note": "約3000年前にさかのぼるとされる温泉。松山市資料で確認",
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu900285/"
+  },
+  "38-towel": {
+    "status": "ok",
+    "note": "今治が大産地。大阪の泉州のほか、三重県津市にもタオルづくりがある",
+    "url": "https://j-net21.smrj.go.jp/solution/development/pdf/chiiki_shigen/shikoku/pdf/watanabe-pile.pdf"
+  },
+  "38-shimanami": {
+    "status": "ok",
+    "note": "尾道市と今治市を結ぶ。34は妥当",
+    "url": "https://www.mlit.go.jp/road/bicycleuse/good-cycle-japan/national_cycle_route/shimanami.html"
+  },
+  "38-sea-bream": {
+    "status": "ok",
+    "note": "上位は愛媛・熊本・高知・三重・長崎",
+    "url": "https://www.pref.ehime.jp/uploaded/attachment/175241.pdf"
+  },
+  "39-katsuo": {
+    "status": "ok",
+    "note": "農水省の伝統食図鑑で、主な伝承地域は高知県内全域と確認",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/katuonotataki.html"
+  },
+  "39-yosakoi": {
+    "status": "ok",
+    "note": "高知が発祥で鳴子が決まり。仙台・原宿・名古屋・佐世保にも大きな祭り(名古屋の鳴子は未確認、念のため追加)(検索結果で確認)",
+    "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202307/202307_05_jp.html"
+  },
+  "39-shimanto": {
+    "status": "ok",
+    "note": "最後の清流とよばれる。本流は高知だが流域は愛媛にもまたがるので念のため38",
+    "url": "https://www.skr.mlit.go.jp/nakamura/shimantoshizensaisei/img/2022.01/pdf/mizu02.pdf"
+  },
+  "39-ryoma": {
+    "status": "ok",
+    "note": "高知市上町に誕生地。市の資料で確認",
+    "url": "https://tabi-mag.jp/ko0006/"
+  },
+  "39-yuzu": {
+    "status": "check",
+    "note": "2021年産の出荷量で高知は52.1%。鹿児島(4.7%)を追加。その他9.9%の内訳は未確認",
+    "url": "https://www.maff.go.jp/chushi/sesaku/export/attach/pdf/kankitu_yushutu-1.pdf"
+  },
+  "40-mentaiko": {
+    "status": "ok",
+    "note": "福岡の名産。下関は伝来の地とされ35は妥当",
+    "url": "https://www.crossroadfukuoka.jp/feature/mentaiko"
+  },
+  "40-yamakasa": {
+    "status": "ok",
+    "note": "博多祇園山笠。読みは「やまかさ」で正しい",
+    "url": "https://www.crossroadfukuoka.jp/feature/yamakasa"
+  },
+  "40-steel": {
+    "status": "ok",
+    "note": "官営八幡製鐵所の創業から重化学工業地帯として発展",
+    "url": "https://www.city.kitakyushu.lg.jp/page/dayori/250801/special/special2.html"
+  },
+  "40-dazaifu": {
+    "status": "ok",
+    "note": "菅原道真をまつる学問の神様と確認",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01832.html"
+  },
+  "40-tonkotsu": {
+    "status": "ok",
+    "note": "久留米が発祥。徳島・広島・横浜家系も豚骨系のスープで有名なため追加",
+    "url": "https://www.ana.co.jp/ja/jp/japan-travel-planner/fukuoka/0000007.html"
+  },
+  "41-arita": {
+    "status": "ok",
+    "note": "有田町は日本の磁器発祥の地と確認",
+    "url": "https://mirasapo-plus.go.jp/resource/pdf/arita_saga.pdf"
+  },
+  "41-yoshinogari": {
+    "status": "ok",
+    "note": "弥生時代の環濠集落で特別史跡。読みも文化庁と一致",
+    "url": "https://online.bunka.go.jp/db/heritages/detail/202936"
+  },
+  "41-nori": {
+    "status": "ok",
+    "note": "有明海は福岡・佐賀・長崎・熊本に囲まれ、佐賀の養殖を確認。4県とも令和5年に収獲がある",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/saga.html"
+  },
+  "41-balloon": {
+    "status": "ok",
+    "note": "栃木・岩手・長野でも大会があるため追加",
+    "url": "https://global.honda/jp/sports/balloon/"
+  },
+  "41-mutsugoro": {
+    "status": "ok",
+    "note": "鹿島市の干潟などに生息。国内は有明海と八代海の一部で、40・42・43は妥当",
+    "url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/43_Hizen_Kashima-higata.pdf"
+  },
+  "42-castella": {
+    "status": "ok",
+    "note": "長崎で発展した名物と確認",
+    "url": "https://kids.rurubu.jp/article/181549/"
+  },
+  "42-peace-statue": {
+    "status": "ok",
+    "note": "長崎市平和公園の像。沖縄県糸満市の平和祈念堂にも「沖縄平和祈念像」がある",
+    "url": "https://www.city.nagasaki.lg.jp/sumai/630000/632000/p010342.html"
+  },
+  "42-dejima": {
+    "status": "ok",
+    "note": "1641年からオランダ商館が置かれた貿易の窓口",
+    "url": "https://nagasakidejima.jp/history/"
+  },
+  "42-loquat": {
+    "status": "ok",
+    "note": "令和6年産で長崎は約32%。表にある県はすべて入っている。佐賀・熊本は県別値がなく未確認",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004046683"
+  },
+  "42-champon": {
+    "status": "ok",
+    "note": "長崎の名物。近江・尼崎・八幡浜・武雄・天草のほか沖縄のごはん料理も有名",
+    "url": "https://rurubu.jp/andmore/article/24457"
+  },
+  "43-aso": {
+    "status": "ok",
+    "note": "大きなカルデラをもつ活火山。気象庁で確認",
+    "url": "https://www.data.jma.go.jp/svd/vois/data/fukuoka/503_Asosan/503_index.html"
+  },
+  "43-kiyomasa": {
+    "status": "ok",
+    "note": "熊本城。清正は江戸城や佐賀の名護屋城の工事も担ったので追加。23も妥当",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-02027.html"
+  },
+  "43-watermelon": {
+    "status": "ok",
+    "note": "令和6年産で熊本は約14%。2%以上の秋田・茨城・長崎を追加",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004045987"
+  },
+  "43-tomato": {
+    "status": "ok",
+    "note": "令和6年産の県別収穫量。熊本が約20%で1位。青森2.9%・埼玉2.0%・静岡1.9%を追加",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040389488&fileKind=0"
+  },
+  "43-igusa": {
+    "status": "ok",
+    "note": "福岡と、昔の産地の岡山・広島も含めた",
+    "url": "https://www.maff.go.jp/j/seisan/tokusan/igusa_tatami-omote.html"
+  },
+  "44-beppu": {
+    "status": "ok",
+    "note": "別府市の温泉。源泉数・湧出量とも多い",
+    "url": "https://www.mlit.go.jp/tagengo-db/common/001543282.docx"
+  },
+  "44-shiitake": {
+    "status": "ok",
+    "note": "茨城県掲載の林野庁資料(令和5年)。大分が約36%で1位。岐阜2.0%・栃木1.6%を追加",
+    "url": "https://www.pref.ibaraki.jp/nourinsuisan/ringyose/kinoko/documents/r6toukeijouhouno33.pdf"
+  },
+  "44-kabosu": {
+    "status": "ok",
+    "note": "大分県が国内の9割以上を生産",
+    "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0033/pdf/0033_register.pdf"
+  },
+  "44-usa": {
+    "status": "ok",
+    "note": "全国の八幡宮の総本宮と確認",
+    "url": "https://www.mlit.go.jp/tagengo-db/common/001558473.pdf"
+  },
+  "44-takasakiyama": {
+    "status": "ok",
+    "note": "野生のニホンザルを餌付けした自然動物園(大分市)",
+    "url": "https://www.gltjp.com/ja/directory/item/12431/"
+  },
+  "45-mango": {
+    "status": "ok",
+    "note": "沖縄・宮崎・鹿児島でほとんどを生産",
+    "url": "https://weathernews.jp/news/202605/150161/"
+  },
+  "45-takachiho": {
+    "status": "ok",
+    "note": "高千穂町の天岩戸・天孫降臨神話。同じ神話の高千穂峰は鹿児島との県境",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01335.html"
+  },
+  "45-chicken-nanban": {
+    "status": "ok",
+    "note": "延岡市発祥の県民の味。農林水産省で確認",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/miyazaki.html"
+  },
+  "45-aoshima": {
+    "status": "ok",
+    "note": "青島の波状の岩は国の天然記念物",
+    "url": "https://online.bunka.go.jp/heritages/detail/206793"
+  },
+  "45-saitobaru": {
+    "status": "ok",
+    "note": "西都市に300基以上。読みも文化庁と一致",
+    "url": "https://online.bunka.go.jp/db/heritages/detail/164151"
+  },
+  "46-sakurajima": {
+    "status": "ok",
+    "note": "2026年12月も小さな噴火が続くと気象庁が発表",
+    "url": "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261214160000_506.html"
+  },
+  "46-sweet-potato": {
+    "status": "ok",
+    "note": "全県が載る令和5年産。鹿児島が約30%で1位(7年産も)。10位の神奈川を追加",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040187944&fileKind=0"
+  },
+  "46-yakushima": {
+    "status": "ok",
+    "note": "縄文杉は屋久島で最大のヤクスギ。環境省で確認",
+    "url": "https://www.env.go.jp/park/yakushima/ywhcc/np/yro.htm"
+  },
+  "46-rocket": {
+    "status": "ok",
+    "note": "種子島宇宙センターから大型ロケットを打ち上げる",
+    "url": "https://www.jaxa.jp/projects/pr/brochure/files/centers02.pdf"
+  },
+  "46-saigo": {
+    "status": "ok",
+    "note": "鹿児島市加治屋町の生まれ。県のページで確認",
+    "url": "https://www.pref.kagoshima.jp/af23/segodonyukari.html"
+  },
+  "47-goya": {
+    "status": "ok",
+    "note": "令和6年産(地域特産野菜)。沖縄が約36%で1位。茨城3.6%・栃木1.9%と9・10位の県を追加",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469204&fileKind=0"
+  },
+  "47-sugarcane": {
+    "status": "ok",
+    "note": "令和7年産。沖縄が全国の約56%、残りは鹿児島。国の調査対象はこの2県のみ",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040495187&fileKind=0"
+  },
+  "47-shurijo": {
+    "status": "ok",
+    "note": "琉球王国の王城。内閣府のページで確認",
+    "url": "https://www8.cao.go.jp/okinawa/5/52.html"
+  },
+  "47-shisa": {
+    "status": "ok",
+    "note": "屋根・玄関・門の上に置く。県の子ども向けページで確認",
+    "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002666/1002667.html"
+  },
+  "47-eisa": {
+    "status": "ok",
+    "note": "沖縄の踊り。新宿と大阪市大正区にも大きなエイサー祭りがある",
+    "url": "https://ryukyushimpo.jp/news/national/entry-3489678.html"
+  },
+  "47-coral": {
+    "status": "ok",
+    "note": "環境省で確認。九州沿岸にもサンゴ群集(熊本・大分は念のため)。徳島の竹ヶ島、愛媛の宇和海にもサンゴの海域公園がある",
+    "url": "https://www.env.go.jp/nature/biodic/coralreefs/reference/mokuji/0101j.pdf"
+  }
+}

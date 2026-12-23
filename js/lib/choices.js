@@ -22,6 +22,18 @@ export function pickDistractors(prefs, answerCode, { includeNeighbor = false, ex
   return picked;
 }
 
+/**
+ * 不正解の選択肢を3つ選ぶ。同じ地方から1〜2つ、残りはほかの地方から。
+ * 同じ地方に使える都道府県がなければ、すべてほかの地方から選ぶ。
+ */
+export function pickMixedDistractors(prefs, answerCode, { exclude = [], rng = Math.random } = {}) {
+  const { region } = prefs.find((p) => p.code === answerCode);
+  const usable = prefs.filter((p) => p.code !== answerCode && !exclude.includes(p.code));
+  const codes = (inRegion) => usable.filter((p) => (p.region === region) === inRegion).map((p) => p.code);
+  const near = sample(codes(true), rng() < 0.5 ? 1 : 2, rng);
+  return [...near, ...sample(codes(false), 3 - near.length, rng)];
+}
+
 /** 4択ボタンを描画する。並びは描画のたびにシャッフルする。 */
 export function renderChoices({ container, codes, data, onChoose }) {
   const box = document.createElement("div");
