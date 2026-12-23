@@ -2,18 +2,20 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { shuffle, pickCodes } from "../js/lib/shuffle.js";
-import { pickDistractors } from "../js/lib/choices.js";
+import { pickDistractors, pickMixedDistractors } from "../js/lib/choices.js";
 import { REGIONS, codesInRegion, selectableCodes } from "../js/lib/regions.js";
 import { parseShapes, bounds, boundsOf, hitTest } from "../js/lib/geometry.js";
 import { ruby } from "../js/lib/ruby.js";
 import { createStore, migrate, masteryOf, needsPractice, starsOf, topRecord, STORAGE_KEY } from "../js/store.js";
 import mapLocate from "../js/quizzes/map-locate.js";
+import featureMatch from "../js/quizzes/feature-match.js";
 import registry from "../js/quizzes/registry.js";
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 const prefs = JSON.parse(read("data/prefectures.json"));
 const shapes = parseShapes(read("data/japan-map.svg"));
-const data = { prefs };
+const features = JSON.parse(read("data/features.json"));
+const data = { prefs, features };
 const pref = (code) => prefs.find((p) => p.code === code);
 const allCodes = prefs.map((p) => p.code);
 const scopes = ["all", ...REGIONS.map((r) => r.id)];
@@ -74,6 +76,41 @@ test("不正解の選択肢は同じ地方を優先し、全国では隣接県�
       const national = pickDistractors(prefs, p.code, { includeNeighbor: true, rng: seeded(seed) });
       assert.equal(new Set([...national, p.code]).size, 4);
       assert.ok(national.some((c) => p.neighbors.includes(c)), p.name);
+    }
+  }
+});
+
+test("とくちょうクイズ:全範囲・全種類で正しい問題ができる", () => {
+  for (const scope of scopes) {
+    for (const category of ["all", "food", "place", "industry", "culture"]) {
+      for (let seed = 1; seed <= 15; seed++) {
+        const round = featureMatch.createRound({ settings: { scope, category }, data, history: {}, rng: seeded(seed) });
+        const label = `${scope} ${category}`;
+        assert.ok(round.length >= 1 && round.length <= 10, `${label}: ${round.length}問`);
+        if (scope === "all") assert.ok(round.length >= 9, label);
+        else if (category === "all") assert.equal(round.length, Math.min(10, codesInRegion(prefs, scope).length), label);
+        assert.equal(new Set(round.map((q) => q.prefCode)).size, round.length);
+        assert.equal(new Set(round.map((q) => q.feature.text)).size, round.length);
+        for (const q of round) {
+          assert.equal(q.feature.pref, q.prefCode);
+          if (category !== "all") assert.equal(q.feature.category, category);
+          if (scope !== "all") assert.equal(pref(q.prefCode).region, scope);
+          assert.equal(new Set(q.choices).size, 4);
+        }
+      }
+    }
+  }
+});
+
+test("とくちょうクイズ:当てはまる県は不正解の選択肢に出ない", () => {
+  for (const f of features) {
+    const near = prefs.filter((p) => p.region === pref(f.pref).region && p.code !== f.pref && !f.alsoFits?.includes(p.code));
+    for (let seed = 1; seed <= 30; seed++) {
+      const picked = pickMixedDistractors(prefs, f.pref, { exclude: f.alsoFits, rng: seeded(seed) });
+      assert.equal(new Set([...picked, f.pref]).size, 4, f.id);
+      assert.ok(!picked.some((c) => f.alsoFits?.includes(c)), f.id);
+      const same = picked.filter((c) => pref(c).region === pref(f.pref).region).length;
+      assert.ok(same <= 2 && same >= Math.min(1, near.length), f.id);
     }
   }
 });

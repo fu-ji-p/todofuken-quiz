@@ -1,6 +1,6 @@
 // オフライン対応。ファイルを追加・削除したら FILES も更新する(テストで照合している)。
 // VERSION は scripts/bump-version.mjs が version.json と同時に書き換える。
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 const PREFIX = "todofuken-quiz-v";
 const CACHE = PREFIX + VERSION;
 const FILES = [
@@ -19,6 +19,7 @@ const FILES = [
   "./js/lib/ruby.js",
   "./js/lib/shuffle.js",
   "./js/lib/sound.js",
+  "./js/quizzes/feature-match.js",
   "./js/quizzes/map-locate.js",
   "./js/quizzes/registry.js",
   "./js/ui/common.js",

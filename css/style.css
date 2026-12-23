@@ -59,7 +59,7 @@ button.big { width: 100%; min-height: 56px; font-size: 1.25rem; }
   display: flex; flex-direction: column; gap: 16px;
   padding: max(12px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
 }
-.bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; }
+.bar { display: grid; grid-template-columns: minmax(max-content, 1fr) auto minmax(0, 1fr); align-items: center; gap: 8px; }
 .bar .back { justify-self: start; padding: 4px 12px; font-size: 18px; white-space: nowrap; }
 
 /* ホーム */
@@ -135,6 +135,17 @@ legend { padding: 0; margin-bottom: 8px; font-weight: 700; }
 .choice.is-correct::before { content: "○"; margin-right: 6px; }
 .choice.is-wrong::before { content: "×"; margin-right: 6px; }
 
+/* とくちょうクイズ */
+.feature-card {
+  order: 1; flex: 1 1 0; min-height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+  padding: 12px; background: #fff; border: 2px solid var(--line); border-radius: 18px; text-align: center; font-size: 1.5rem; font-weight: 700; line-height: 1.6;
+}
+.feature-card .emoji { font-size: 5rem; line-height: 1.1; }
+.is-answered .feature-card { flex: none; min-height: 0; flex-direction: row; gap: 8px; padding: 4px 8px; font-size: 1.05rem; }
+.is-answered .feature-card .emoji { font-size: 1.5rem; }
+.trivia { order: 1; flex: none; padding: 4px 12px; background: #fff7d6; border-radius: 14px; font-size: 16px; line-height: 1.6; }
+.trivia li { display: flex; gap: 6px; }
+
 /* 地図 */
 .map-box { position: relative; flex: 1 1 0; min-height: 140px; overflow: hidden; background: var(--sea); border-radius: 14px; }
 .map-box > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
@@ -197,6 +208,15 @@ dialog form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-t
   .prompt, .feedback { grid-row: 2; }
   .choices, .confirm { grid-row: 3; align-self: end; }
   .next { grid-row: 4; }
+}
+/* 背の低い画面では、回答後は地図とまめちしきを優先する */
+@media (max-height: 700px) {
+  .is-answered .feature-card ~ .choices, .trivia li + li { display: none; }
+}
+@media (orientation: landscape) and (max-height: 600px) {
+  .feature-card { grid-column: 1; grid-row: 1 / -1; }
+  .is-answered .feature-card { grid-column: 2; grid-row: 3; align-self: start; }
+  .trivia { grid-column: 2; grid-row: 3; align-self: end; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before { animation: none !important; transition: none !important; }

@@ -2,7 +2,7 @@
 import { createMap } from "../lib/map.js";
 import { pickDistractors, renderChoices, markChoices } from "../lib/choices.js";
 import { pickCodes } from "../lib/shuffle.js";
-import { REGIONS, codesInRegion, selectableCodes } from "../lib/regions.js";
+import { SCOPE_CHOICES, codesInRegion, selectableCodes } from "../lib/regions.js";
 import { prefRuby } from "../lib/ruby.js";
 import { needsPractice } from "../store.js";
 
@@ -33,10 +33,7 @@ export default {
       key: "scope",
       label: "はんい",
       default: "kanto",
-      choices: [
-        { value: "all", label: "全国", ruby: [["全国", "ぜんこく"]] },
-        ...REGIONS.map((r) => ({ value: r.id, label: r.label, ruby: [[r.label, r.kana]] })),
-      ],
+      choices: SCOPE_CHOICES,
     },
     {
       key: "count",
